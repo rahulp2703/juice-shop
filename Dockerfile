@@ -1,3 +1,4 @@
+## Dockerfile for OWASP Juice Shop
 FROM node:24 AS installer
 COPY . /juice-shop
 WORKDIR /juice-shop
